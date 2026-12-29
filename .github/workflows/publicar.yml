@@ -4,8 +4,6 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: '0 6 * * 1' # lunes a las 6:00 UTC
   workflow_dispatch: # botón "Run workflow"
 
 permissions:

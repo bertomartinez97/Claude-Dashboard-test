@@ -11,7 +11,13 @@ Google Sheet  →  GitHub Actions  →  comprobaciones  →  GitHub Pages
 
 - Si los datos cuadran, se publica la web nueva.
 - Si algo falla, no se publica nada: la web sigue con los últimos datos buenos y GitHub muestra qué fila hay que corregir.
-- Se ejecuta los lunes a las 6:00 UTC, con cada cambio en el código y cuando pulsas **Actions > Comprobar y publicar > Run workflow**. Cambiar el Sheet no publica al momento.
+- Se ejecuta con cada cambio en el código y cuando pulsas **Actions > Comprobar y publicar > Run workflow**. Cambiar el Sheet no publica nada por sí solo.
+- No hay ejecución programada. Para que se actualice sola cada lunes, añade esto debajo de `on:` en `.github/workflows/publicar.yml`:
+
+  ```yaml
+    schedule:
+      - cron: '0 6 * * 1'
+  ```
 
 | Pieza | Dónde está |
 |---|---|
@@ -46,8 +52,6 @@ Este montaje es **público**: cualquiera con el enlace ve la web, el Sheet y, si
 
 - **Lectura:** una cuenta de servicio con acceso al Sheet privado, o una consulta SQL, con la clave guardada en los *secrets* de GitHub.
 - **Publicación:** un alojamiento con inicio de sesión, el que apruebe IT.
-
-GitHub puede desactivar la ejecución programada de un repositorio público si pasa 60 días sin actividad. Se reactiva desde Actions.
 
 ## En tu ordenador
 
