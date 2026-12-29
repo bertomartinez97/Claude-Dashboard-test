@@ -1,0 +1,41 @@
+worksite_id,worksite,cliente,sector,region,manager
+WS-01,Hub Alder Bend,Tervane Cargo,Logística,Noreste,Maren Oduya
+WS-02,Centro Brisk Hollow,Zavenna Apparel,Retail,Noreste,Teo Brannigan
+WS-03,Hub Cinder Point,Oxbarrow Depots,Logística,Sureste,Lucía Ferrand
+WS-04,Centro Dovemoor,Pindle & Rowe,Retail,Sureste,Darnell Voss
+WS-05,Hub Elkridge Flats,Quillmar Parcel,Logística,Medio Oeste,Ingrid Pellar
+WS-06,Centro Fallow Creek,Lumabay Home,Retail,Medio Oeste,Caleb Montrose
+WS-07,Hub Gannet Bay,Brantova Freight,Logística,Suroeste,Ximena Aldaz
+WS-08,Planta Hartsell,Ferrowick Steelworks,Manufactura,Suroeste,Ruben Tackett
+WS-09,Planta Ironleaf,Cobblegate Meats,Alimentación,Oeste,Priya Lindqvist
+WS-10,Planta Juniper Gap,Kestrane Motors,Manufactura,Oeste,Owen Castellar
+WS-11,Planta Kettle Run,Yarrowdale Dairy,Alimentación,Noreste,Maren Oduya
+WS-12,Planta Larkmere,Dunmorrow Plastics,Manufactura,Noreste,Teo Brannigan
+WS-13,Planta Mossgate,Solbrisa Bakery,Alimentación,Sureste,Lucía Ferrand
+WS-14,Planta Northwick,Halvex Components,Manufactura,Sureste,Darnell Voss
+WS-15,Planta Osprey Falls,Marrowfen Foods,Alimentación,Medio Oeste,Ingrid Pellar
+WS-16,Hub Pinegrove Junction,Tervane Cargo,Logística,Medio Oeste,Caleb Montrose
+WS-17,Centro Quarry Hill,Zavenna Apparel,Retail,Suroeste,Ximena Aldaz
+WS-18,Hub Redfern,Oxbarrow Depots,Logística,Suroeste,Ruben Tackett
+WS-19,Centro Saltmarsh,Pindle & Rowe,Retail,Oeste,Priya Lindqvist
+WS-20,Hub Thornbury Flats,Quillmar Parcel,Logística,Oeste,Owen Castellar
+WS-21,Centro Umber Valley,Lumabay Home,Retail,Noreste,Maren Oduya
+WS-22,Hub Vireo Springs,Brantova Freight,Logística,Noreste,Teo Brannigan
+WS-23,Planta Wexcombe,Ferrowick Steelworks,Manufactura,Sureste,Lucía Ferrand
+WS-24,Planta Yellowpine,Cobblegate Meats,Alimentación,Sureste,Darnell Voss
+WS-25,Planta Ashgrove Mills,Kestrane Motors,Manufactura,Medio Oeste,Ingrid Pellar
+WS-26,Planta Birchwater,Yarrowdale Dairy,Alimentación,Medio Oeste,Caleb Montrose
+WS-27,Planta Copperline,Dunmorrow Plastics,Manufactura,Suroeste,Ximena Aldaz
+WS-28,Planta Dustin Fork,Solbrisa Bakery,Alimentación,Suroeste,Ruben Tackett
+WS-29,Planta Eastmere,Halvex Components,Manufactura,Oeste,Priya Lindqvist
+WS-30,Planta Foxglen,Marrowfen Foods,Alimentación,Oeste,Owen Castellar
+WS-31,Hub Granite Pass,Tervane Cargo,Logística,Noreste,Maren Oduya
+WS-32,Centro Hollis Ferry,Zavenna Apparel,Retail,Noreste,Teo Brannigan
+WS-33,Hub Indigo Mesa,Oxbarrow Depots,Logística,Sureste,Lucía Ferrand
+WS-34,Centro Jasper Cross,Pindle & Rowe,Retail,Sureste,Darnell Voss
+WS-35,Hub Kingsfold,Quillmar Parcel,Logística,Medio Oeste,Ingrid Pellar
+WS-36,Centro Lowell Prairie,Lumabay Home,Retail,Medio Oeste,Caleb Montrose
+WS-37,Hub Meridian Oaks,Brantova Freight,Logística,Suroeste,Ximena Aldaz
+WS-38,Planta Nettlebrook,Ferrowick Steelworks,Manufactura,Suroeste,Ruben Tackett
+WS-39,Planta Orchard Bluff,Cobblegate Meats,Alimentación,Oeste,Priya Lindqvist
+WS-40,Planta Palisade Row,Kestrane Motors,Manufactura,Oeste,Owen Castellar
