@@ -28,6 +28,6 @@ falla('fila duplicada', [...lineas, lineas[9]].join('\n'), /ya tiene datos/);
 falla('worksite desconocido', celda(5, 'worksite_id', 'WS-99'), /WS-99 no está/);
 falla('manager en dos regiones', S, /más de un valor en region/, W.replace('Noreste', 'Oeste'));
 test('enlace de Sheet', () => {
-  assert.equal(urlCsv('https://docs.google.com/spreadsheets/d/abc_1-2/edit?gid=77#gid=77'), 'https://docs.google.com/spreadsheets/d/abc_1-2/export?format=csv&gid=77');
-  assert.throws(() => urlCsv('https://docs.google.com/spreadsheets/d/abc/edit'));
+  assert.equal(urlCsv('https://docs.google.com/spreadsheets/d/abc_1-2/edit?gid=77#gid=77', 'semanal'), 'https://docs.google.com/spreadsheets/d/abc_1-2/gviz/tq?tqx=out:csv&headers=1&sheet=semanal');
+  assert.throws(() => urlCsv('https://drive.google.com/file/d/abc/view', 'semanal'));
 });

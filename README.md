@@ -15,7 +15,7 @@ Google Sheet  →  GitHub Actions  →  comprobaciones  →  GitHub Pages
 
 | Pieza | Dónde está |
 |---|---|
-| Enlaces del Sheet | `fuente.json` |
+| Enlace del Sheet | `fuente.json` |
 | Definición de cada métrica y umbrales de alerta | `web/metrics.js` |
 | Comprobaciones | `scripts/checks.mjs` |
 | Páginas y diseño | `web/app.js`, `web/style.css` |
@@ -28,7 +28,7 @@ Google Sheet  →  GitHub Actions  →  comprobaciones  →  GitHub Pages
 
 1. En Drive, sube `data/staffing-ops-datos.xlsx` y ábrelo con Google Sheets. Guárdalo como hoja de cálculo de Google (Archivo > Guardar como Hojas de cálculo de Google).
 2. Compártelo como **Cualquier persona con el enlace: lector**.
-3. Abre la pestaña `worksites`, copia la dirección del navegador y pégala en `fuente.json`. Haz lo mismo con `semanal`. Mientras estén vacías, se usan los datos de ejemplo de `data/`.
+3. Copia el enlace del Sheet y pégalo en `fuente.json`. Las pestañas tienen que llamarse `worksites` y `semanal`. Sin enlace, se usan los datos de ejemplo de `data/`.
 4. En GitHub, ve a **Settings > Pages** y elige **GitHub Actions** en *Source*.
 5. Lanza **Run workflow**. La dirección de la web aparece al terminar.
 
