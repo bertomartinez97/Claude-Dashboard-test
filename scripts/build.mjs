@@ -7,14 +7,12 @@ import { urlCsv } from './sheet.mjs';
 const raiz = new URL('../', import.meta.url);
 const fuente = JSON.parse(await readFile(new URL('fuente.json', raiz), 'utf8'));
 const pestañas = ['worksites', 'semanal'];
-const puestas = pestañas.filter((p) => fuente[p]);
 const informe = (t) => { console.log(t); if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, t + '\n\n'); };
 const parar = (t) => { informe(t); process.exit(1); };
 
-if (puestas.length === 1) parar(`En fuente.json falta el enlace de la pestaña "${pestañas.find((p) => !fuente[p])}".`);
 const leer = async (p) => {
-  if (!puestas.length) return readFile(new URL(`data/${p}.csv`, raiz), 'utf8');
-  const r = await fetch(urlCsv(fuente[p]), { signal: AbortSignal.timeout(60000) });
+  if (!fuente.sheet) return readFile(new URL(`data/${p}.csv`, raiz), 'utf8');
+  const r = await fetch(urlCsv(fuente.sheet, p), { signal: AbortSignal.timeout(60000) });
   const t = await r.text();
   // Si el Sheet no está compartido, Google devuelve una página de inicio de sesión, no un CSV
   if (!r.ok || !/csv/.test(r.headers.get('content-type') ?? '')) throw new Error(`No se puede leer la pestaña "${p}" (respuesta ${r.status}). Revisa que el Sheet esté compartido como "Cualquier persona con el enlace: lector".`);
@@ -32,5 +30,5 @@ await rm(dist, { recursive: true, force: true });
 await cp(new URL('web/', raiz), dist, { recursive: true });
 await mkdir(new URL('data/', dist), { recursive: true });
 await Promise.all(pestañas.map((p, i) => writeFile(new URL(`data/${p}.csv`, dist), csv[i])));
-await writeFile(new URL('data/meta.json', dist), JSON.stringify({ leido: new Date().toISOString(), origen: puestas.length ? 'Google Sheet' : 'archivo de ejemplo' }));
+await writeFile(new URL('data/meta.json', dist), JSON.stringify({ leido: new Date().toISOString(), origen: fuente.sheet ? 'Google Sheet' : 'archivo de ejemplo' }));
 informe(`Datos correctos: ${resumen}.`);
