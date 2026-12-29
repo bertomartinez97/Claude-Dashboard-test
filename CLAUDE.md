@@ -17,3 +17,6 @@
 - Fill rate = asignados al final / solicitados
 - Attrition semanal = bajas / asignados al inicio
 - Conversión de onboarding = empiezan / aplican
+- Para volver al umbral = margen bruto semanal que se recuperaría al llegar justo al umbral. Con varias alertas, la mayor, nunca la suma. La rotación no tiene coste en los datos: se mide en bajas de más por semana.
+- La alerta de volumen se mide siempre en 13 semanas, sea cual sea el periodo elegido.
+- Un diagnóstico solo compara lo que los datos sostienen: no sugieras una causa sin comprobar que distingue a ese worksite de los demás.
